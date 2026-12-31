@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Quicksand:wght@400;600;700&display=swap");
+:root { --coffee: #7e4129; --caramel: #e64464; --cream: #87e876; --line: #65d8ea; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: var(--cream); color: var(--coffee); }
+header { background: var(--coffee); color: var(--cream); padding: 24px; text-align: center; }
+h1, header p { margin: 0; }
+h1 { font-family: Georgia, serif; }
+main { max-width: 1100px; margin: auto; padding: 16px; display: grid; gap: 24px; align-items: start; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.card { background: #ea7f95; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+.card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--line); }
+.info { padding: 10px 12px; }
+.card button { margin: auto 12px 12px; }
+.cart { background: #eb6d8f; border: 1px solid var(--line); border-radius: 14px; padding: 0 16px 16px; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+button { background: var(--caramel); color: #fb7c91; border: 0; border-radius: 999px; padding: 8px 16px; font-size: 1rem; cursor: pointer; }
+button:disabled { opacity: .4; cursor: default; }
+.alert { background: #f2d16e; padding: 8px; border-radius: 8px; font-weight: 700; }
+@media (min-width: 800px) { .shop { grid-template-columns: 2fr 1fr; } }
+body, button { font-family: "Quicksand", sans-serif; }
+h1, h2 { font-family: "Playfair Display", serif; }

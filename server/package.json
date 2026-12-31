@@ -1,0 +1,14 @@
+{
+  "name": "food-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.7",
+    "socket.io": "^4.8.4"
+  }
+}
