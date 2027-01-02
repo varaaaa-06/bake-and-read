@@ -1,3 +1,4 @@
+import { fileURLToPath } from "url";
 import dns from "node:dns";
 dns.setServers(["8.8.8.8", "1.1.1.1"]);
 import express from "express";
@@ -22,6 +23,7 @@ const Order = mongoose.model("Order", new mongoose.Schema({
 const app = express();
 app.use(cors());
 app.use(express.json());
+app.use(express.static(fileURLToPath(new URL("../client/dist", import.meta.url))));
 const server = createServer(app);
 const io = new Server(server, { cors: { origin: "*" } });
 const notify = () => io.emit("orders-changed");
@@ -79,3 +81,4 @@ if (await MenuItem.countDocuments() === 0) {
 }
 const port = process.env.PORT || 5000;
 server.listen(port, () => console.log("Server running on port " + port));
+
